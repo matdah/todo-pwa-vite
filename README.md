@@ -1,13 +1,11 @@
 # Övningsuppgift - PWA
-Progressive Web Apps (PWA) kombinerar det bästa av webb och mobila applikationer. I denna övning ska du skapa en enkel todo-lista som demonstrerar grundläggande PWA-funktionalitet, utan att använda en service worker.
+Progressive Web Apps (PWA) kombinerar det bästa av webb och mobila applikationer. I denna övning ska du skapa en enkel todo-lista som demonstrerar grundläggande PWA-funktionalitet.
 
 ## Lärandemål
 Efter denna övning kommer du att förstå:
 - Hur man skapar en installerbar webbapplikation
-- Grundläggande offline-funktionalitet
 - Användning av Web App Manifest
 - Lokal datalagring i webbläsaren
-- Hantering av online/offline-status
 
 ## Uppgiftsbeskrivning
 
@@ -33,26 +31,21 @@ Styla applikationen för att:
 - Ha tydlig visuell feedback för todo-items
 - Visa tydlig skillnad mellan färdiga och ofärdiga todos
 - Se bra ut på både mobila enheter och desktop
+- Använd med fördel SASS/SCSS (detta exempel använder "vanlig" CSS)
 
 ### Del 4: JavaScript-funktionalitet
 Implementera följande funktioner:
 1. Lägga till nya todos
 2. Markera todos som färdiga
 3. Spara todos i localStorage
-4. Visa online/offline-status
-5. Hantera installation av PWA:n
 
 ## Krav
-- Appen ska fungera utan internet efter första laddningen
 - Todos ska sparas mellan sessioner
 - Användaren ska kunna installera appen på sin enhet
 - Appen ska vara responsiv
-- Allt ska vara i en enda HTML-fil (inline CSS och JavaScript)
 
 ## Tips
 - Använd `localStorage` för att spara todos
-- Lyssna på `online` och `offline` events för statusindikatorn
-- Använd `beforeinstallprompt` event för installationsfunktionalitet
 - Testa regelbundet i olika webbläsare och på olika enheter
 
 ## Utmaningar för vidare utveckling
@@ -68,8 +61,7 @@ För att testa din lösning:
 2. Testa följande scenarion:
    - Lägg till några todos
    - Markera några som färdiga
-   - Stäng webbläsaren och öppna igen - todos ska finnas kvar
-   - Stäng av internet - appen ska fortfarande fungera
+   - Testa installation av PWA till din dator
    - På en mobil enhet - testa installation
    - Verifiera att allt fungerar i olika webbläsare
 
@@ -81,4 +73,4 @@ För att testa din lösning:
 
 
 ## Av
-Mattias Dahlgren, Mittuniversitetet, 2025
+Mattias Dahlgren, Mittuniversitetet, 2026
